@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Auto Numbered Rows with jQuery</title>
+    <style>
+        table {
+            width: 50%;
+            border-collapse: collapse;
+        }
+        th, td {
+            border: 1px solid black;
+            padding: 8px;
+            text-align: left;
+        }
+    </style>
+    <script src="jquery/jquery.js"></script>
+</head>
+<body>
+
+<h2>Auto Numbered Table Rows with jQuery</h2>
+
+<table>
+    <thead>
+    <tr>
+        <th>#</th>
+        <th>Name</th>
+        <th>Age</th>
+    </tr>
+    </thead>
+    <tbody id="table-body">
+    <tr>
+        <td></td>
+        <td>John Doe</td>
+        <td>30</td>
+    </tr>
+    <tr>
+        <td></td>
+        <td>Jane Doe</td>
+        <td>28</td>
+    </tr>
+    <tr>
+        <td></td>
+        <td>Sam Smith</td>
+        <td>22</td>
+    </tr>
+    </tbody>
+</table>
+
+<script>
+    $(document).ready(function() {
+        $("#table-body tr").each(function(index) {
+            $(this).find("td:first").text(index + 1);
+        });
+    });
+</script>
+
+</body>
+</html>

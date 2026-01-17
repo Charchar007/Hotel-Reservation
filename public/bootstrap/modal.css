@@ -1,0 +1,12 @@
+.corner-modal .modal-dialog {
+    position: fixed;
+    top: 30px;
+    right: 0;
+    margin: 30px;
+    max-width: 300px; /* Adjust the width as needed */
+}
+
+.corner-modal .modal-content {
+    border-radius: 0.5rem;
+}
+

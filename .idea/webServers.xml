@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="WebServers">
+    <option name="servers">
+      <webServer id="0fabf6a5-3f73-4b6f-b55e-f70dd2863b8b" name="HotelReservation" url="http://localhost/HotelReservation">
+        <fileTransfer mountedRoot="C:\xampp\htdocs\HotelReservation" accessType="MOUNT" port="0" />
+      </webServer>
+    </option>
+  </component>
+</project>
